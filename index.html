@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Study Planner</h1>
+            <p>Manage your tasks and study time easily</p>
+        </header>
+
+        <!-- LOGIN / SIGNUP -->
+        <section class="card">
+            <h2>Username</h2>
+
+            <input type="text" id="username" placeholder="Enter Username">
+            <input type="email" id="email" placeholder="Enter Email">
+            <input type="password" id="password" placeholder="Enter Password">
+
+            <div class="button-group">
+                <button onclick="signup()">Sign Up</button>
+                <button onclick="login()">Login</button>
+                <button onclick="logout()">Logout</button>
+            </div>
+
+            <p id="accountMessage"></p>
+        </section>
+
+        <!-- DASHBOARD -->
+        <section class="card">
+            <h2>Dashboard</h2>
+            <p>Welcome to your study dashboard.</p>
+        </section>
+
+        <!-- PROFILE -->
+        <section class="card">
+            <h2>Profile</h2>
+
+            <input type="text" id="profileInfo" placeholder="Update Profile Info">
+            <button onclick="updateProfile()">Save Profile</button>
+
+            <p id="profileDisplay"></p>
+        </section>
+
+        <!-- TASK SECTION -->
+        <section class="card">
+            <h2>Tasks</h2>
+
+            <input type="text" id="taskName" placeholder="Task Name">
+            <textarea id="taskDescription" placeholder="Task Description"></textarea>
+
+            <button onclick="addTask()">Add Task</button>
+
+            <ul id="taskList"></ul>
+        </section>
+
+        <!-- CALENDAR -->
+        <section class="card">
+            <h2>Calendar</h2>
+
+            <input type="date" id="calendarDate">
+            <button onclick="selectDate()">Select Date</button>
+
+</html>

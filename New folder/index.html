@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+            <h2>User Account</h2>
+
+            <input type="text" id="username" placeholder="Enter Username">
+            <input type="email" id="email" placeholder="Enter Email">
+            <input type="password" id="password" placeholder="Enter Password">
+
+            <div class="button-group">
+                <button onclick="signup()">Sign Up</button>
+                <button onclick="login()">Login</button>
+                <button onclick="logout()">Logout</button>
+            </div>
+
+            <p id="accountMessage"></p>
+        </section>
+
+        <!-- DASHBOARD -->
+        <section class="card">
+            <h2>Dashboard</h2>
+            <p>Welcome to your study dashboard.</p>
+        </section>
+
+        <!-- PROFILE -->
+        <section class="card">
+            <h2>Profile</h2>
+
+            <input type="text" id="profileInfo" placeholder="Update Profile Info">
+            <button onclick="updateProfile()">Save Profile</button>
+
+            <p id="profileDisplay"></p>
+        </section>
+
+        <!-- TASK SECTION -->
+        <section class="card">
+            <h2>Tasks</h2>
+
+            <input type="text" id="taskName" placeholder="Task Name">
+            <textarea id="taskDescription" placeholder="Task Description"></textarea>
+
+            <button onclick="addTask()">Add Task</button>
+
+            <ul id="taskList"></ul>
+        </section>
+
+        <!-- CALENDAR -->
+        <section class="card">
+            <h2>Calendar</h2>
+
+            <input type="date" id="calendarDate">
+            <button onclick="selectDate()">Select Date</button>
+
+            <p id="selectedDate"></p>
+        </section>
+
+        <!-- STUDY TIMER -->
+        <section class="card">
+            <h2>Study Timer</h2>
+
+            <input type="number" id="minutes" placeholder="Minutes">
+
+            <div class="button-group">
+                <button onclick="startTimer()">Start Timer</button>
+                <button onclick="stopTimer()">Stop Timer</button>
+            </div>
+
+            <h3 id="timerDisplay">00:00</h3>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
